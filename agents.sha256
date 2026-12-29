@@ -1,3 +1,3 @@
-d663f53cc1c90aa1c1c7819d177f412a04db6e91e4b55899fddd6e7bbce176f9  xsysadmin-agent-linux-amd64 0.19.1
-9dd63846f612f5f1a0e39fcb66898047ba57bcc62d25176d6a5dd3a54627e6b4  xsysadmin-agent-linux-arm64 0.19.1
-bba4253cee74684213bf253c1c1248ef291a60888bd816398dc332d1e9e51c94  xsysadmin-agent-windows-amd64.exe 0.19.1
+f1ea67e460065ceccf283a7aaa3f7e64690c620799cca020f46f6aad1e82818c *xsysadmin-agent-linux-amd64
+21d8cc2332e9e14b1f6d91d8d1130011e2cf983d4465f8e8e113b65483f2cf73 *xsysadmin-agent-linux-arm64
+ab80b681fe8fea58aa0d3feb60b6d5b1452e427f85ce7082ab502c616640b801 *xsysadmin-agent-windows-amd64.exe
